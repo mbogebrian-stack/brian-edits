@@ -579,7 +579,61 @@ footer{
 flex-direction:column;
 }
 
+}.profile-box{
+position:relative;
+overflow:hidden;
 }
+
+.profile-box img{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.profile-overlay{
+position:absolute;
+left:30px;
+bottom:30px;
+z-index:2;
+text-shadow:0 2px 15px rgba(0,0,0,.8);
+}
+
+.profile-overlay strong{
+display:block;
+font-size:32px;
+line-height:1;
+margin-top:8px;
+ .profile-box{
+position:relative;
+overflow:hidden;
+}
+
+.profile-box img{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.profile-overlay{
+position:absolute;
+left:30px;
+bottom:30px;
+z-index:2;
+text-shadow:0 2px 15px rgba(0,0,0,.8);
+}
+
+.profile-overlay strong{
+display:block;
+font-size:32px;
+line-height:1;
+margin-top:8px;
+}
+
+</style> }
 </style>
 </head>
 
@@ -647,24 +701,29 @@ Based in Cameroon · Available worldwide
 
 <div class="hero-visual">
 
-<div class="hero-screen">
+<div class="hero-screen profile-box">
+ 
 
-<span class="eyebrow">
+<span <img src="profile.png" alt="Brian Edits">
+ 
+
+<div class="profile-overlay">
+ 
+<span class="eyebrow"> 
 BRIAN EDITS
 </span>
 
 <strong>
-Commercial<br>
-Content
+Video Editor <br>
+& Motion Graphics 
 </strong>
-
-<div class="play">
-▶
+ 
 </div>
 
-</div>
 
-</div>
+
+
+ 
 
 </section>
 
