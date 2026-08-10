@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Brian Edits — Professional video editing, motion graphics, business advertisements, product videos and social media content.">
+<title>Brian Edits | Video Editor</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#08090c;
+color:#f5f7fb;
+line-height:1.6;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+.nav{
+position:sticky;
+top:0;
+z-index:100;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:18px 6%;
+background:rgba(8,9,12,.9);
+backdrop-filter:blur(15px);
+border-bottom:1px solid #252933;
+}
+
+.logo{
+font-size:20px;
+font-weight:800;
+letter-spacing:-1px;
+}
+
+.logo span{
+color:#1597ff;
+}
+
+.nav-links{
+display:flex;
+gap:28px;
+color:#a6acb8;
+font-size:14px;
+}
+
+.nav-links a:hover{
+color:white;
+}
+
+.hire{
+background:#1597ff;
+padding:10px 18px;
+border-radius:30px;
+font-weight:700;
+font-size:13px;
+}
+
+.hero{
+max-width:1200px;
+margin:auto;
+padding:110px 6%;
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:70px;
+align-items:center;
+}
+
+.eyebrow{
+font-size:11px;
+font-weight:800;
+letter-spacing:2px;
+color:#63bcff;
+text-transform:uppercase;
+}
+
+.hero h1{
+font-size:clamp(45px,6vw,78px);
+line-height:.98;
+letter-spacing:-5px;
+margin:18px 0 25px;
+}
+
+.hero h1 span{
+color:#1597ff;
+}
+
+.hero-description{
+max-width:650px;
+color:#a6acb8;
+font-size:17px;
+}
+
+.buttons{
+display:flex;
+gap:12px;
+margin:30px 0 18px;
+}
+
+.button{
+display:inline-block;
+padding:13px 22px;
+border-radius:30px;
+font-weight:700;
+font-size:14px;
+border:1px solid #303542;
+}
+
+.primary{
+background:#1597ff;
+border-color:#1597ff;
+color:white;
+}
+
+.secondary{
+color:white;
+}
+
+.availability{
+font-size:12px;
+color:#777e8c;
+}
+
+.hero-visual{
+height:390px;
+border:1px solid #303542;
+border-radius:30px;
+padding:14px;
+background:#11141a;
+transform:rotate(2deg);
+box-shadow:0 30px 80px rgba(0,0,0,.5);
+}
+
+.hero-screen{
+height:100%;
+border-radius:22px;
+padding:30px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+background:
+radial-gradient(circle at 70% 25%,#1597ff66,transparent 35%),
+linear-gradient(145deg,#171b25,#08090c);
+}
+
+.hero-screen strong{
+font-size:45px;
+line-height:1;
+letter-spacing:-3px;
+}
+
+.play{
+width:55px;
+height:55px;
+border:1px solid #ffffff44;
+border-radius:50%;
+display:grid;
+place-items:center;
+color:#63bcff;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:100px 6%;
+}
+
+.section-title{
+font-size:clamp(32px,4vw,50px);
+line-height:1.05;
+letter-spacing:-3px;
+margin:10px 0 15px;
+}
+
+.section-description{
+color:#a6acb8;
+max-width:650px;
+margin-bottom:40px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.service{
+background:#101217;
+border:1px solid #292d37;
+border-radius:22px;
+padding:28px;
+}
+
+.icon{
+font-size:25px;
+color:#63bcff;
+margin-bottom:20px;
+}
+
+.service h3{
+font-size:18px;
+margin-bottom:10px;
+}
+
+.service p{
+font-size:13px;
+color:#a6acb8;
+}
+
+.portfolio{
+border-top:1px solid #191c23;
+}
+
+.projects{
+display:grid;
+grid-template-columns:1.3fr 1fr 1fr;
+gap:15px;
+}
+
+.project{
+height:320px;
+border-radius:22px;
+padding:28px;
+display:flex;
+align-items:flex-end;
+border:1px solid #292d37;
+overflow:hidden;
+position:relative;
+}
+
+.project:before{
+content:"";
+position:absolute;
+inset:0;
+background:radial-gradient(circle at 70% 25%,#1597ff66,transparent 40%);
+}
+
+.project:nth-child(2):before{
+background:radial-gradient(circle at 30% 30%,#ff4ca555,transparent 40%);
+}
+
+.project:nth-child(3):before{
+background:radial-gradient(circle at 70% 30%,#ffb12e55,transparent 40%);
+}
+
+.project-content{
+position:relative;
+z-index:2;
+}
+
+.project-label{
+font-size:10px;
+font-weight:800;
+letter-spacing:2px;
+color:#cbd2dd;
+}
+
+.project h3{
+font-size:30px;
+letter-spacing:-1px;
+}
+
+.project p{
+font-size:12px;
+color:#aeb4bf;
+}
+
+.note{
+font-size:12px;
+color:#777e8c;
+margin-top:15px;
+}
+
+.pricing{
+border-top:1px solid #191c23;
+}
+
+.price-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+.price-card{
+background:#101217;
+border:1px solid #292d37;
+border-radius:22px;
+padding:28px;
+display:flex;
+flex-direction:column;
+}
+
+.price-card.featured{
+border-color:#1597ff;
+box-shadow:0 20px 70px #1597ff12;
+}
+
+.price-card h3{
+font-size:18px;
+margin:9px 0 15px;
+}
+
+.price{
+font-size:31px;
+font-weight:800;
+letter-spacing:-2px;
+}
+
+.price small{
+font-size:11px;
+letter-spacing:0;
+}
+
+.foreign{
+color:#63bcff;
+font-size:12px;
+margin-bottom:18px;
+}
+
+.features{
+list-style:none;
+margin-bottom:20px;
+}
+
+.features li{
+color:#a6acb8;
+font-size:12px;
+padding:7px 0;
+border-bottom:1px solid #ffffff08;
+}
+
+.features li:before{
+content:"✓";
+color:#63bcff;
+margin-right:8px;
+}
+
+.card-button{
+margin-top:auto;
+text-align:center;
+padding:11px;
+border-radius:25px;
+border:1px solid #3a414e;
+font-size:12px;
+font-weight:700;
+}
+
+.featured .card-button{
+background:#1597ff;
+border-color:#1597ff;
+}
+
+.monthly{
+margin-top:15px;
+background:#101217;
+border:1px solid #292d37;
+border-radius:22px;
+padding:30px;
+display:grid;
+grid-template-columns:1fr 2fr;
+gap:30px;
+align-items:center;
+}
+
+.monthly h3{
+font-size:23px;
+margin:6px 0;
+}
+
+.monthly p{
+color:#a6acb8;
+font-size:13px;
+}
+
+.month-options{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.month-option{
+border:1px solid #292d37;
+border-radius:15px;
+padding:18px;
+}
+
+.month-option strong,
+.month-option b,
+.month-option span{
+display:block;
+}
+
+.month-option b{
+font-size:17px;
+margin:4px 0;
+}
+
+.month-option span{
+font-size:11px;
+color:#63bcff;
+}
+
+.training{
+margin-top:15px;
+background:#101217;
+border:1px solid #292d37;
+border-radius:22px;
+padding:30px;
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:15px;
+align-items:center;
+}
+
+.training h3{
+font-size:23px;
+margin-top:5px;
+}
+
+.training-card{
+border:1px solid #292d37;
+border-radius:15px;
+padding:18px;
+}
+
+.training-card b,
+.training-card span{
+display:block;
+}
+
+.training-card span{
+color:#63bcff;
+font-size:11px;
+}
+
+.contact{
+max-width:1100px;
+margin:60px auto 100px;
+padding:80px 6%;
+text-align:center;
+border-top:1px solid #292d37;
+border-bottom:1px solid #292d37;
+}
+
+.contact h2{
+font-size:clamp(35px,5vw,60px);
+letter-spacing:-3px;
+margin:10px 0;
+}
+
+.contact p{
+max-width:600px;
+margin:auto;
+color:#a6acb8;
+}
+
+.contact-info{
+margin-top:20px;
+font-size:12px;
+color:#777e8c;
+}
+
+footer{
+border-top:1px solid #292d37;
+padding:35px 6%;
+display:flex;
+justify-content:space-between;
+gap:20px;
+color:#777e8c;
+font-size:12px;
+}
+
+footer strong{
+color:white;
+}
+
+footer strong span{
+color:#1597ff;
+}
+
+@media(max-width:950px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.hero-visual{
+display:none;
+}
+
+.services{
+grid-template-columns:1fr 1fr;
+}
+
+.price-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.projects{
+grid-template-columns:1fr;
+}
+
+.monthly{
+grid-template-columns:1fr;
+}
+
+.training{
+grid-template-columns:1fr 1fr;
+}
+
+.training h3{
+grid-column:1/-1;
+}
+
+}
+
+@media(max-width:600px){
+
+.nav{
+padding:15px 5%;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero,
+.section{
+padding-left:5%;
+padding-right:5%;
+}
+
+.hero{
+padding-top:70px;
+}
+
+.hero h1{
+font-size:48px;
+letter-spacing:-3px;
+}
+
+.services,
+.price-grid,
+.month-options,
+.training{
+grid-template-columns:1fr;
+}
+
+.projects{
+grid-template-columns:1fr;
+}
+
+.project{
+height:250px;
+}
+
+.buttons{
+flex-direction:column;
+}
+
+.button{
+text-align:center;
+}
+
+.training h3{
+grid-column:auto;
+}
+
+footer{
+flex-direction:column;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+
+<a href="#" class="logo">
+BRIAN<span>EDITS</span>
+</a>
+
+<nav class="nav-links">
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="hire" href="https://wa.me/237677892554">
+Hire me
+</a>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<div class="eyebrow">
+VIDEO EDITOR • MOTION GRAPHICS
+</div>
+
+<h1>
+Turn your footage into
+<span>content people remember.</span>
+</h1>
+
+<p class="hero-description">
+Professional short-form content, business advertisements,
+product videos, storytelling and social-media editing for
+brands, businesses and creators.
+</p>
+
+<div class="buttons">
+
+<a class="button primary" href="#pricing">
+View pricing
+</a>
+
+<a class="button secondary" href="https://wa.me/237677892554">
+Contact me
+</a>
+
+</div>
+
+<p class="availability">
+Based in Cameroon · Available worldwide
+</p>
+
+</div>
+
+
+<div class="hero-visual">
+
+<div class="hero-screen">
+
+<span class="eyebrow">
+BRIAN EDITS
+</span>
+
+<strong>
+Commercial<br>
+Content
+</strong>
+
+<div class="play">
+▶
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services" class="section">
+
+<div class="eyebrow">
+WHAT I DO
+</div>
+
+<h2 class="section-title">
+Editing built around your goal.
+</h2>
+
+<p class="section-description">
+From social-media videos to professional advertisements,
+I create edits designed to make your content look polished,
+modern and engaging.
+</p>
+
+
+<div class="services">
+
+<div class="service">
+
+<div class="icon">▶</div>
+
+<h3>
+Short-form Content
+</h3>
+
+<p>
+TikTok, Instagram Reels and YouTube Shorts with strong
+pacing, captions, music, sound effects and engaging visuals.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="icon">✦</div>
+
+<h3>
+Business Advertisements
+</h3>
+
+<p>
+Promotional videos designed to present your business,
+service or offer clearly and professionally.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="icon">◇</div>
+
+<h3>
+Product Videos
+</h3>
+
+<p>
+Cinematic product showcases using compositing,
+animation, motion graphics and sound design.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="icon">◌</div>
+
+<h3>
+Storytelling
+</h3>
+
+<p>
+Edits combining footage, narration, music and motion
+graphics to keep viewers engaged.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio" class="section portfolio">
+
+<div class="eyebrow">
+SELECTED WORK
+</div>
+
+<h2 class="section-title">
+Recent projects.
+</h2>
+
+<p class="section-description">
+A selection of promotional and commercial projects.
+Replace these cards with your actual project thumbnails
+and links as your portfolio grows.
+</p>
+
+
+<div class="projects">
+
+
+<div class="project">
+
+<div class="project-content">
+
+<div class="project-label">
+COMMERCIAL
+</div>
+
+<h3>
+SADEL
+</h3>
+
+<p>
+Household product advertisement
+</p>
+
+</div>
+
+</div>
+
+
+<div class="project">
+
+<div class="project-content">
+
+<div class="project-label">
+BEAUTY
+</div>
+
+<h3>
+Mabelle Nails
+</h3>
+
+<p>
+Beauty brand promotional video
+</p>
+
+</div>
+
+</div>
+
+
+<div class="project">
+
+<div class="project-content">
+
+<div class="project-label">
+FOOD
+</div>
+
+<h3>
+Food Service
+</h3>
+
+<p>
+Delivery and event promotion
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+<p class="note">
+Your real project videos/thumbnails can be added here later.
+</p>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section id="pricing" class="section pricing">
+
+<div class="eyebrow">
+VIDEO EDITING SERVICES
+</div>
+
+<h2 class="section-title">
+Simple pricing.
+</h2>
+
+<p class="section-description">
+Starting prices. Final quotes depend on footage, duration,
+complexity and number of revisions.
+</p>
+
+
+<div class="price-grid">
+
+
+<!-- SHORT FORM -->
+
+<div class="price-card">
+
+<div class="eyebrow">
+SHORT-FORM
+</div>
+
+<h3>
+Social Media Edit
+</h3>
+
+<div class="price">
+6,000 <small>FCFA</small>
+</div>
+
+<div class="foreign">
+From $10 · €9
+</div>
+
+<ul class="features">
+
+<li>Up to 60 seconds</li>
+<li>Captions & music</li>
+<li>Sound effects</li>
+<li>Professional pacing</li>
+<li>1 revision</li>
+
+</ul>
+
+<a class="card-button"
+href="https://wa.me/237677892554?text=Hello%20Brian%20Edits%2C%20I%27m%20interested%20in%20a%20short-form%20video.">
+Get started
+</a>
+
+</div>
+
+
+<!-- BUSINESS -->
+
+<div class="price-card featured">
+
+<div class="eyebrow">
+BUSINESS AD
+</div>
+
+<h3>
+Promotional Video
+</h3>
+
+<div class="price">
+12,000 <small>FCFA</small>
+</div>
+
+<div class="foreign">
+From $20 · €18
+</div>
+
+<ul class="features">
+
+<li>15–30 second advertisement</li>
+<li>Motion graphics</li>
+<li>Music & sound design</li>
+<li>Product/service presentation</li>
+<li>2 revisions</li>
+
+</ul>
+
+<a class="card-button"
+href="https://wa.me/237677892554?text=Hello%20Brian%20Edits%2C%20I%27m%20interested%20in%20a%20business%20advertisement.">
+Get started
+</a>
+
+</div>
+
+
+<!-- PRODUCT -->
+
+<div class="price-card">
+
+<div class="eyebrow">
+PRODUCT
+</div>
+
+<h3>
+Cinematic Showcase
+</h3>
+
+<div class="price">
+15,000 <small>FCFA</small>
+</div>
+
+<div class="foreign">
+From $25 · €23
+</div>
+
+<ul class="features">
+
+<li>Product cutout/compositing</li>
+<li>Cinematic movement</li>
+<li>Sound design</li>
+<li>Color correction</li>
+<li>2 revisions</li>
+
+</ul>
+
+<a class="card-button"
+href="https://wa.me/237677892554?text=Hello%20Brian%20Edits%2C%20I%27m%20interested%20in%20a%20product%20video.">
+Get started
+</a>
+
+</div>
+
+
+<!-- EVENT -->
+
+<div class="price-card">
+
+<div class="eyebrow">
+EVENT
+</div>
+
+<h3>
+Event Highlight
+</h3>
+
+<div class="price">
+25,000 <small>FCFA</small>
+</div>
+
+<div class="foreign">
+From $40 · €37
+</div>
+
+<ul class="features">
+
+<li>Event highlights</li>
+<li>Music & sound design</li>
+<li>Dynamic transitions</li>
+<li>Color correction</li>
+<li>2 revisions</li>
+
+</ul>
+
+<a class="card-button"
+href="https://wa.me/237677892554?text=Hello%20Brian%20Edits%2C%20I%27m%20interested%20in%20an%20event%20video.">
+Get started
+</a>
+
+</div>
+
+</div>
+
+
+<!-- MONTHLY -->
+
+<div class="monthly">
+
+<div>
+
+<div class="eyebrow">
+MONTHLY CONTENT
+</div>
+
+<h3>
+Consistent content without the editing workload.
+</h3>
+
+<p>
+For businesses and creators who need regular
+social-media videos.
+</p>
+
+</div>
+
+
+<div class="month-options">
+
+<div class="month-option">
+
+<strong>
+4 Reels
+</strong>
+
+<b>
+50,000 FCFA
+</b>
+
+<span>
+$80 · €74 / month
+</span>
+
+</div>
+
+
+<div class="month-option">
+
+<strong>
+8 Reels
+</strong>
+
+<b>
+90,000 FCFA
+</b>
+
+<span>
+$150 · €138 / month
+</span>
+
+</div>
+
+
+<div class="month-option">
+
+<strong>
+12 Reels
+</strong>
+
+<b>
+120,000 FCFA
+</b>
+
+<span>
+$200 · €184 / month
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- TRAINING -->
+
+<div class="training">
+
+<div>
+
+<div class="eyebrow">
+CAPCUT TRAINING
+</div>
+
+<h3>
+Learn to edit confidently.
+</h3>
+
+</div>
+
+
+<div class="training-card">
+
+<b>
+3-Day Starter
+</b>
+
+<strong>
+3,500 FCFA
+</strong>
+
+<span>
+$6 · €6
+</span>
+
+</div>
+
+
+<div class="training-card">
+
+<b>
+7-Day Pro
+</b>
+
+<strong>
+7,000 FCFA
+</strong>
+
+<span>
+$12 · €11
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<div class="eyebrow">
+LET'S WORK TOGETHER
+</div>
+
+<h2>
+Have a project in mind?
+</h2>
+
+<p>
+Send me your footage, idea or business details and
+let's discuss the right editing package for you.
+</p>
+
+
+<div class="buttons" style="justify-content:center">
+
+<a class="button primary"
+href="https://wa.me/237677892554">
+WhatsApp me
+</a>
+
+<a class="button secondary"
+href="mailto:briancapcuttraining@gmail.com">
+Email me
+</a>
+
+</div>
+
+
+<div class="contact-info">
+
+WhatsApp: +237 677 892 554
+&nbsp; · &nbsp;
+briancapcuttraining@gmail.com
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<strong>
+BRIAN<span>EDITS</span>
+</strong>
+
+<span>
+Video Editing · Motion Graphics · Commercial Content
+</span>
+
+<span>
+© 2026 Brian Edits
+</span>
+
+</footer>
+
+</body>
+  </html>
