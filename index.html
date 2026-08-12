@@ -235,7 +235,14 @@ border:1px solid #292d37;
 overflow:hidden;
 position:relative;
 }
-
+.project video{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
 .project:before{
 content:"";
 position:absolute;
@@ -840,77 +847,69 @@ and links as your portfolio grows.
 
 <div class="projects">
 
+    <div class="project">
+        <video controls playsinline preload="metadata">
+            <source src="project1.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
 
-<div class="project">
+        <div class="project-content">
+            <div class="project-label">
+                VIDEO EDITING
+            </div>
 
-<div class="project-content">
+            <h3>
+                Project 01
+            </h3>
 
-<div class="project-label">
-COMMERCIAL
-</div>
+            <p>
+                Short-form video edit showcasing my editing and visual storytelling.
+            </p>
+        </div>
+    </div>
 
-<h3>
-SADEL
-</h3>
+    <div class="project">
 
-<p>
-Household product advertisement
-</p>
+        <div class="project-content">
+            <div class="project-label">
+                COMING SOON
+            </div>
 
-</div>
+            <h3>
+                New Project
+            </h3>
 
-</div>
+            <p>
+                More of my latest video work will be added here.
+            </p>
+        </div>
 
+    </div>
 
-<div class="project">
+    <div class="project">
 
-<div class="project-content">
+        <div class="project-content">
+            <div class="project-label">
+                COMING SOON
+            </div>
 
-<div class="project-label">
-BEAUTY
-</div>
+            <h3>
+                New Project
+            </h3>
 
-<h3>
-Mabelle Nails
-</h3>
+            <p>
+                More projects and client work coming soon.
+            </p>
+        </div>
 
-<p>
-Beauty brand promotional video
-</p>
-
-</div>
-
-</div>
-
-
-<div class="project">
-
-<div class="project-content">
-
-<div class="project-label">
-FOOD
-</div>
-
-<h3>
-Food Service
-</h3>
-
-<p>
-Delivery and event promotion
-</p>
+    </div>
 
 </div>
-
-</div>
-
-
-</div>
-
-<p class="note">
-Your real project videos/thumbnails can be added here later.
-</p>
 
 </section>
+
+
+
 
 
 <!-- PRICING -->
