@@ -244,7 +244,29 @@ position:relative;
 background:#08090c; 
     z-index:1;
 }
-.project:before{
+.project:first-child .project-content{
+    position:absolute;
+    left:28px;
+    bottom:28px;
+    z-index:2;
+}
+
+.project:first-child .project-content h3{
+    margin:6px 0 0;
+}
+
+.project:first-child:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.75),
+        transparent 45%
+    );
+    z-index:1;
+    pointer-events:none;
+    }.project:before{
 content:"";
 position:absolute;
 inset:0;
@@ -840,9 +862,7 @@ Recent projects.
 </h2>
 
 <p class="section-description">
-A selection of promotional and commercial projects.
-Replace these cards with your actual project thumbnails
-and links as your portfolio grows.
+Selected video editing and motion graphics work.
 </p>
 
 
@@ -862,10 +882,6 @@ and links as your portfolio grows.
     <h3>
         Restaurant Promo
     </h3>
-
-    <p>
-        Self-initiated commercial edit using stock and sourced footage to demonstrate promotional storytelling.
-    </p>
         </div>
 
     <div class="project">
