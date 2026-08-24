@@ -214,48 +214,57 @@ margin-bottom:10px;
 font-size:13px;
 color:#a6acb8;
 }
-
 .portfolio{
-border-top:1px solid #191c23;
+    border-top:1px solid #191c23;
 }
 
 .projects{
-display:grid;
-grid-template-columns:1.3fr 1fr 1fr;
-gap:15px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:15px;
 }
 
 .project{
-height:320px;
-border-radius:22px;
-padding:28px;
-display:flex;
-align-items:flex-end;
-border:1px solid #292d37;
-overflow:hidden;
-position:relative;
+    height:320px;
+    border-radius:22px;
+    border:1px solid #292d37;
+    overflow:hidden;
+    position:relative;
+    background:#08090c;
 }
+
 .project video{
     position:absolute;
     inset:0;
     width:100%;
     height:100%;
     object-fit:contain;
-background:#08090c; 
+    background:#08090c;
     z-index:1;
 }
-.project:first-child .project-content{
+
+.project-content{
     position:absolute;
-    left:28px;
-    bottom:28px;
-    z-index:2;
+    left:18px;
+    bottom:18px;
+    z-index:3;
+    text-shadow:0 2px 12px rgba(0,0,0,.8);
 }
 
-.project:first-child .project-content h3{
+.project-label{
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:#cbd2dd;
+}
+
+.project h3{
+    font-size:24px;
+    letter-spacing:-1px;
     margin:6px 0 0;
 }
 
-.project:first-child:after{
+.project:after{
     content:"";
     position:absolute;
     inset:0;
@@ -264,41 +273,10 @@ background:#08090c;
         rgba(0,0,0,.75),
         transparent 45%
     );
-    z-index:1;
+    z-index:2;
     pointer-events:none;
-    }.project:before{
-content:"";
-position:absolute;
-inset:0;
-background:radial-gradient(circle at 70% 25%,#1597ff66,transparent 40%);
-}
-
-.project:nth-child(2):before{
-background:radial-gradient(circle at 30% 30%,#ff4ca555,transparent 40%);
-}
-
-.project:nth-child(3):before{
-background:radial-gradient(circle at 70% 30%,#ffb12e55,transparent 40%);
-}
-
-.project-content{
-position:relative;
-z-index:2;
-}
-
-.project-label{
-font-size:10px;
-font-weight:800;
-letter-spacing:2px;
-color:#cbd2dd;
-}
-
-.project h3{
-font-size:30px;
-letter-spacing:-1px;
-}
-
-.project p{
+    }
+    .project p{
 font-size:12px;
 color:#aeb4bf;
 }
@@ -308,7 +286,6 @@ font-size:12px;
 color:#777e8c;
 margin-top:15px;
 }
-
 .pricing{
 border-top:1px solid #191c23;
 }
@@ -853,76 +830,109 @@ graphics to keep viewers engaged.
 
 <section id="portfolio" class="section portfolio">
 
-<div class="eyebrow">
-SELECTED WORK
-</div>
-
-<h2 class="section-title">
-Recent projects.
-</h2>
-
-<p class="section-description">
-Selected video editing and motion graphics work.
-</p>
-
-
-<div class="projects">
-
-    <div class="project">
-        <video controls playsinline preload="metadata">
-         <source src="restaurant-promo.mp4" type="video/mp4">
-            Your browser does not support video playback.
-        </video>
-
-        <div class="project-content">
-    <div class="project-label">
-        SPEC AD
+    <div class="eyebrow">
+        SELECTED WORK
     </div>
 
-    <h3>
-        Restaurant Promo
-    </h3>
-        </div>
+    <h2 class="section-title">
+        Recent projects.
+    </h2>
 
-    <div class="project">
+    <p class="section-description">
+        Selected video editing and motion graphics work.
+    </p>
 
-        <div class="project-content">
-            <div class="project-label">
-                COMING SOON
+
+    <div class="projects">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project">
+
+            <video controls playsinline preload="metadata">
+
+                <source src="restaurant-promo.mp4" type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+
+            <div class="project-content">
+
+                <div class="project-label">
+                    SPEC AD
+                </div>
+
+                <h3>
+                    Restaurant Promo
+                </h3>
+
             </div>
 
-            <h3>
-                New Project
-            </h3>
-
-            <p>
-                More of my latest video work will be added here.
-            </p>
         </div>
 
-    </div>
 
-    <div class="project">
+        <!-- PROJECT 2 -->
 
-        <div class="project-content">
-            <div class="project-label">
-                COMING SOON
+        <div class="project">
+
+            <video controls playsinline preload="metadata">
+
+                <source src="mabelle-nails.mp4" type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+
+            <div class="project-content">
+
+                <div class="project-label">
+                    BEAUTY PROMO
+                </div>
+
+                <h3>
+                    Mabelle Nails
+                </h3>
+
             </div>
 
-            <h3>
-                New Project
-            </h3>
-
-            <p>
-                More projects and client work coming soon.
-            </p>
         </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project">
+
+            <video controls playsinline preload="metadata">
+
+                <source src="motion-graphics.mp4" type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+
+            <div class="project-content">
+
+                <div class="project-label">
+                    MOTION GRAPHICS
+                </div>
+
+                <h3>
+                    Motion Graphics
+                </h3>
+
+            </div>
+
+        </div>
+
 
     </div>
 
-</div>
-
-</section>
+    </section>
 
 
 
